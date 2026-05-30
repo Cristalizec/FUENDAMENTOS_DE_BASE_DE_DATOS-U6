@@ -1,0 +1,4 @@
+"id_rutina","id_miembro","id_entrenador","tipo_rutina","fecha_inicio"
+1,1,1,"Fuerza","2026-05-01"
+2,2,2,"Cardio","2026-05-02"
+3,3,3,"CrossFit","2026-05-03"

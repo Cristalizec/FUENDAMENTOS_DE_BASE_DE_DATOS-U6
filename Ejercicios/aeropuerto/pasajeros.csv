@@ -1,0 +1,4 @@
+"id_pasajero","nombre","nacionalidad","edad","correo"
+1,"Carlos Méndez","Mexicana",30,NULL
+2,"Ana Torres","Argentina",25,NULL
+3,"Luis Pérez","Mexicana",40,NULL
